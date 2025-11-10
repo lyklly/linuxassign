@@ -1,0 +1,162 @@
+[
+  {
+    "id": "68",
+    "name": "module_work",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 6,
+    "end_line": 6,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "69",
+    "name": "module_event",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 7,
+    "end_line": 7,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "70",
+    "name": "module_callback",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 8,
+    "end_line": 8,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "75",
+    "name": "module_setup",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "global",
+    "start_line": 5,
+    "end_line": 5,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "76",
+    "name": "module_execute",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "global",
+    "start_line": 6,
+    "end_line": 6,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "77",
+    "name": "module_teardown",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "global",
+    "start_line": 7,
+    "end_line": 7,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "81",
+    "name": "global_rescan_work",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 7,
+    "end_line": 7,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "82",
+    "name": "global_cleanup_work",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 8,
+    "end_line": 8,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "83",
+    "name": "net_handler",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 9,
+    "end_line": 9,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "84",
+    "name": "io_handler",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 10,
+    "end_line": 10,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "85",
+    "name": "usb_device",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 11,
+    "end_line": 11,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "86",
+    "name": "pci_device",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 12,
+    "end_line": 12,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "87",
+    "name": "data_callback",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 13,
+    "end_line": 13,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "88",
+    "name": "completion_cb",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 14,
+    "end_line": 14,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "92",
+    "name": "subsystem_init",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "global",
+    "start_line": 5,
+    "end_line": 5,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.h"
+  },
+  {
+    "id": "93",
+    "name": "subsystem_run",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "global",
+    "start_line": 6,
+    "end_line": 6,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.h"
+  }
+]

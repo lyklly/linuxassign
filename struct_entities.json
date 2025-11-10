@@ -1,0 +1,74 @@
+[
+  {
+    "id": "95",
+    "name": "list_node",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 5,
+    "end_line": 8,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "96",
+    "name": "work_struct",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 11,
+    "end_line": 16,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "97",
+    "name": "timer",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 19,
+    "end_line": 24,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "98",
+    "name": "delayed_work",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 27,
+    "end_line": 30,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "99",
+    "name": "event_handler",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 33,
+    "end_line": 38,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "100",
+    "name": "device_ops",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 41,
+    "end_line": 46,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "101",
+    "name": "device",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 49,
+    "end_line": 54,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "102",
+    "name": "callback_entry",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 57,
+    "end_line": 61,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  }
+]

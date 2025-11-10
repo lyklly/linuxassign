@@ -1,0 +1,18 @@
+{
+  "module_work+global": "68",
+  "module_event+global": "69",
+  "module_callback+global": "70",
+  "module_setup+global": "75",
+  "module_execute+global": "76",
+  "module_teardown+global": "77",
+  "global_rescan_work+global": "81",
+  "global_cleanup_work+global": "82",
+  "net_handler+global": "83",
+  "io_handler+global": "84",
+  "usb_device+global": "85",
+  "pci_device+global": "86",
+  "data_callback+global": "87",
+  "completion_cb+global": "88",
+  "subsystem_init+global": "92",
+  "subsystem_run+global": "93"
+}

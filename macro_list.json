@@ -1,0 +1,134 @@
+[
+    {
+        "file": "addition/subsystem.c",
+        "location": [
+            21,
+            5,
+            21,
+            64
+        ],
+        "name": "INIT_DELAYED_WORK(&global_rescan_work, work_rescan_handler)",
+        "macro": "do { do { (&((&(&global_rescan_work)->work)->entry))->next = (&((&(&global_rescan_work)->work)->entry)); (&((&(&global_rescan_work)->work)->entry))->prev = (&((&(&global_rescan_work)->work)->entry)); } while (0); ((&(&global_rescan_work)->work)->func) = (work_rescan_handler); ((&(&global_rescan_work)->work)->flags) = 0x2000; ((&(&global_rescan_work)->work)->pending) = 0; (&(&global_rescan_work)->timer)->callback = NULL; (&(&global_rescan_work)->timer)->active = 0; } while (0)",
+        "extracted_lines": "do { do { (&((&(&global_rescan_work)->work)->entry))->next = (&((&(&global_rescan_work)->work)->entry)); (&((&(&global_rescan_work)->work)->entry))->prev = (&((&(&global_rescan_work)->work)->entry)); } while (0); ((&(&global_rescan_work)->work)->func) = (work_rescan_handler); ((&(&global_rescan_work)->work)->flags) = 0x2000; ((&(&global_rescan_work)->work)->pending) = 0; (&(&global_rescan_work)->timer)->callback = NULL; (&(&global_rescan_work)->timer)->active = 0; } while (0);"
+    },
+    {
+        "file": "addition/subsystem.c",
+        "location": [
+            22,
+            5,
+            22,
+            66
+        ],
+        "name": "INIT_DELAYED_WORK(&global_cleanup_work, work_cleanup_handler)",
+        "macro": "do { do { (&((&(&global_cleanup_work)->work)->entry))->next = (&((&(&global_cleanup_work)->work)->entry)); (&((&(&global_cleanup_work)->work)->entry))->prev = (&((&(&global_cleanup_work)->work)->entry)); } while (0); ((&(&global_cleanup_work)->work)->func) = (work_cleanup_handler); ((&(&global_cleanup_work)->work)->flags) = 0x2000; ((&(&global_cleanup_work)->work)->pending) = 0; (&(&global_cleanup_work)->timer)->callback = NULL; (&(&global_cleanup_work)->timer)->active = 0; } while (0)",
+        "extracted_lines": "do { do { (&((&(&global_cleanup_work)->work)->entry))->next = (&((&(&global_cleanup_work)->work)->entry)); (&((&(&global_cleanup_work)->work)->entry))->prev = (&((&(&global_cleanup_work)->work)->entry)); } while (0); ((&(&global_cleanup_work)->work)->func) = (work_cleanup_handler); ((&(&global_cleanup_work)->work)->flags) = 0x2000; ((&(&global_cleanup_work)->work)->pending) = 0; (&(&global_cleanup_work)->timer)->callback = NULL; (&(&global_cleanup_work)->timer)->active = 0; } while (0);"
+    },
+    {
+        "file": "addition/subsystem.c",
+        "location": [
+            25,
+            5,
+            25,
+            66
+        ],
+        "name": "INIT_EVENT_HANDLER(&net_handler, network_event_handler, NULL)",
+        "macro": "do { do { (&((&net_handler)->list))->next = (&((&net_handler)->list)); (&((&net_handler)->list))->prev = (&((&net_handler)->list)); } while (0); ((&net_handler)->handler) = (network_event_handler); ((&net_handler)->context) = (NULL); ((&net_handler)->priority) = 0; } while (0)",
+        "extracted_lines": "do { do { (&((&net_handler)->list))->next = (&((&net_handler)->list)); (&((&net_handler)->list))->prev = (&((&net_handler)->list)); } while (0); ((&net_handler)->handler) = (network_event_handler); ((&net_handler)->context) = (NULL); ((&net_handler)->priority) = 0; } while (0);"
+    },
+    {
+        "file": "addition/subsystem.c",
+        "location": [
+            26,
+            5,
+            26,
+            60
+        ],
+        "name": "INIT_EVENT_HANDLER(&io_handler, io_event_handler, NULL)",
+        "macro": "do { do { (&((&io_handler)->list))->next = (&((&io_handler)->list)); (&((&io_handler)->list))->prev = (&((&io_handler)->list)); } while (0); ((&io_handler)->handler) = (io_event_handler); ((&io_handler)->context) = (NULL); ((&io_handler)->priority) = 0; } while (0)",
+        "extracted_lines": "do { do { (&((&io_handler)->list))->next = (&((&io_handler)->list)); (&((&io_handler)->list))->prev = (&((&io_handler)->list)); } while (0); ((&io_handler)->handler) = (io_event_handler); ((&io_handler)->context) = (NULL); ((&io_handler)->priority) = 0; } while (0);"
+    },
+    {
+        "file": "addition/subsystem.c",
+        "location": [
+            29,
+            5,
+            33,
+            41
+        ],
+        "name": "SETUP_DEVICE_OPS(&usb_device, usb_device_init, usb_device_start, usb_device_stop, usb_device_release)",
+        "macro": "do { ((&usb_device)->ops.init) = (usb_device_init); ((&usb_device)->ops.start) = (usb_device_start); ((&usb_device)->ops.stop) = (usb_device_stop); ((&usb_device)->ops.release) = (usb_device_release); (&usb_device)->status = 0; } while (0)",
+        "extracted_lines": "do { ((&usb_device)->ops.init) = (usb_device_init); ((&usb_device)->ops.start) = (usb_device_start); ((&usb_device)->ops.stop) = (usb_device_stop); ((&usb_device)->ops.release) = (usb_device_release); (&usb_device)->status = 0; } while (0);"
+    },
+    {
+        "file": "addition/subsystem.c",
+        "location": [
+            35,
+            5,
+            39,
+            45
+        ],
+        "name": "SETUP_DEVICE_OPS(&pci_device, device_init_handler, device_start_handler, device_stop_handler, device_release_handler)",
+        "macro": "do { ((&pci_device)->ops.init) = (device_init_handler); ((&pci_device)->ops.start) = (device_start_handler); ((&pci_device)->ops.stop) = (device_stop_handler); ((&pci_device)->ops.release) = (device_release_handler); (&pci_device)->status = 0; } while (0)",
+        "extracted_lines": "do { ((&pci_device)->ops.init) = (device_init_handler); ((&pci_device)->ops.start) = (device_start_handler); ((&pci_device)->ops.stop) = (device_stop_handler); ((&pci_device)->ops.release) = (device_release_handler); (&pci_device)->status = 0; } while (0);"
+    },
+    {
+        "file": "addition/subsystem.c",
+        "location": [
+            42,
+            5,
+            42,
+            65
+        ],
+        "name": "REGISTER_CALLBACK(&data_callback, data_ready_callback, NULL)",
+        "macro": "do { do { (&((&data_callback)->node))->next = (&((&data_callback)->node)); (&((&data_callback)->node))->prev = (&((&data_callback)->node)); } while (0); ((&data_callback)->callback) = (data_ready_callback); ((&data_callback)->data) = (NULL); } while (0)",
+        "extracted_lines": "do { do { (&((&data_callback)->node))->next = (&((&data_callback)->node)); (&((&data_callback)->node))->prev = (&((&data_callback)->node)); } while (0); ((&data_callback)->callback) = (data_ready_callback); ((&data_callback)->data) = (NULL); } while (0);"
+    },
+    {
+        "file": "addition/subsystem.c",
+        "location": [
+            43,
+            5,
+            43,
+            65
+        ],
+        "name": "REGISTER_CALLBACK(&completion_cb, completion_callback, NULL)",
+        "macro": "do { do { (&((&completion_cb)->node))->next = (&((&completion_cb)->node)); (&((&completion_cb)->node))->prev = (&((&completion_cb)->node)); } while (0); ((&completion_cb)->callback) = (completion_callback); ((&completion_cb)->data) = (NULL); } while (0)",
+        "extracted_lines": "do { do { (&((&completion_cb)->node))->next = (&((&completion_cb)->node)); (&((&completion_cb)->node))->prev = (&((&completion_cb)->node)); } while (0); ((&completion_cb)->callback) = (completion_callback); ((&completion_cb)->data) = (NULL); } while (0);"
+    },
+    {
+        "file": "addition/module.c",
+        "location": [
+            15,
+            5,
+            15,
+            50
+        ],
+        "name": "INIT_WORK(&module_work, work_cleanup_handler)",
+        "macro": "do { do { (&((&module_work)->entry))->next = (&((&module_work)->entry)); (&((&module_work)->entry))->prev = (&((&module_work)->entry)); } while (0); ((&module_work)->func) = (work_cleanup_handler); (&module_work)->flags = 0; (&module_work)->pending = 0; } while (0)",
+        "extracted_lines": "do { do { (&((&module_work)->entry))->next = (&((&module_work)->entry)); (&((&module_work)->entry))->prev = (&((&module_work)->entry)); } while (0); ((&module_work)->func) = (work_cleanup_handler); (&module_work)->flags = 0; (&module_work)->pending = 0; } while (0);"
+    },
+    {
+        "file": "addition/module.c",
+        "location": [
+            18,
+            5,
+            18,
+            70
+        ],
+        "name": "INIT_EVENT_HANDLER(&module_event, io_event_handler, &module_work)",
+        "macro": "do { do { (&((&module_event)->list))->next = (&((&module_event)->list)); (&((&module_event)->list))->prev = (&((&module_event)->list)); } while (0); ((&module_event)->handler) = (io_event_handler); ((&module_event)->context) = (&module_work); ((&module_event)->priority) = 0; } while (0)",
+        "extracted_lines": "do { do { (&((&module_event)->list))->next = (&((&module_event)->list)); (&((&module_event)->list))->prev = (&((&module_event)->list)); } while (0); ((&module_event)->handler) = (io_event_handler); ((&module_event)->context) = (&module_work); ((&module_event)->priority) = 0; } while (0);"
+    },
+    {
+        "file": "addition/module.c",
+        "location": [
+            21,
+            5,
+            21,
+            76
+        ],
+        "name": "REGISTER_CALLBACK(&module_callback, completion_callback, &module_event)",
+        "macro": "do { do { (&((&module_callback)->node))->next = (&((&module_callback)->node)); (&((&module_callback)->node))->prev = (&((&module_callback)->node)); } while (0); ((&module_callback)->callback) = (completion_callback); ((&module_callback)->data) = (&module_event); } while (0)",
+        "extracted_lines": "do { do { (&((&module_callback)->node))->next = (&((&module_callback)->node)); (&((&module_callback)->node))->prev = (&((&module_callback)->node)); } while (0); ((&module_callback)->callback) = (completion_callback); ((&module_callback)->data) = (&module_event); } while (0);"
+    }
+]

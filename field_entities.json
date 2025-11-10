@@ -1,0 +1,272 @@
+[
+  {
+    "id": "103",
+    "name": "next",
+    "type": "FIELD",
+    "style": null,
+    "scope": "list_node",
+    "start_line": 6,
+    "end_line": 6,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "104",
+    "name": "prev",
+    "type": "FIELD",
+    "style": null,
+    "scope": "list_node",
+    "start_line": 7,
+    "end_line": 7,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "105",
+    "name": "entry",
+    "type": "FIELD",
+    "style": null,
+    "scope": "work_struct",
+    "start_line": 12,
+    "end_line": 12,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "106",
+    "name": "func",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "work_struct",
+    "start_line": 13,
+    "end_line": 13,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "107",
+    "name": "flags",
+    "type": "FIELD",
+    "style": "unsigned long",
+    "scope": "work_struct",
+    "start_line": 14,
+    "end_line": 14,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "108",
+    "name": "pending",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "work_struct",
+    "start_line": 15,
+    "end_line": 15,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "109",
+    "name": "expires",
+    "type": "FIELD",
+    "style": "unsigned long",
+    "scope": "timer",
+    "start_line": 20,
+    "end_line": 20,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "110",
+    "name": "callback",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "timer",
+    "start_line": 21,
+    "end_line": 21,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "111",
+    "name": "data",
+    "type": "FIELD",
+    "style": "unsigned long",
+    "scope": "timer",
+    "start_line": 22,
+    "end_line": 22,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "112",
+    "name": "active",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "timer",
+    "start_line": 23,
+    "end_line": 23,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "113",
+    "name": "work",
+    "type": "FIELD",
+    "style": null,
+    "scope": "delayed_work",
+    "start_line": 28,
+    "end_line": 28,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "114",
+    "name": "timer",
+    "type": "FIELD",
+    "style": null,
+    "scope": "delayed_work",
+    "start_line": 29,
+    "end_line": 29,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "115",
+    "name": "list",
+    "type": "FIELD",
+    "style": null,
+    "scope": "event_handler",
+    "start_line": 34,
+    "end_line": 34,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "116",
+    "name": "handler",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "event_handler",
+    "start_line": 35,
+    "end_line": 35,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "117",
+    "name": "context",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "event_handler",
+    "start_line": 36,
+    "end_line": 36,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "118",
+    "name": "priority",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "event_handler",
+    "start_line": 37,
+    "end_line": 37,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "119",
+    "name": "init",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "device_ops",
+    "start_line": 42,
+    "end_line": 42,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "120",
+    "name": "start",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "device_ops",
+    "start_line": 43,
+    "end_line": 43,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "121",
+    "name": "stop",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "device_ops",
+    "start_line": 44,
+    "end_line": 44,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "122",
+    "name": "release",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "device_ops",
+    "start_line": 45,
+    "end_line": 45,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "123",
+    "name": "name",
+    "type": "FIELD",
+    "style": "char",
+    "scope": "device",
+    "start_line": 50,
+    "end_line": 50,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "124",
+    "name": "ops",
+    "type": "FIELD",
+    "style": null,
+    "scope": "device",
+    "start_line": 51,
+    "end_line": 51,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "125",
+    "name": "private_data",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "device",
+    "start_line": 52,
+    "end_line": 52,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "126",
+    "name": "status",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "device",
+    "start_line": 53,
+    "end_line": 53,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "127",
+    "name": "node",
+    "type": "FIELD",
+    "style": null,
+    "scope": "callback_entry",
+    "start_line": 58,
+    "end_line": 58,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "128",
+    "name": "callback",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "callback_entry",
+    "start_line": 59,
+    "end_line": 59,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "129",
+    "name": "data",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "callback_entry",
+    "start_line": 60,
+    "end_line": 60,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  }
+]

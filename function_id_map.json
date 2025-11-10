@@ -1,0 +1,78 @@
+{
+  "device_init_handler": [
+    "2",
+    "19"
+  ],
+  "device_start_handler": [
+    "3",
+    "20"
+  ],
+  "device_stop_handler": [
+    "4",
+    "21"
+  ],
+  "device_release_handler": [
+    "5",
+    "22"
+  ],
+  "usb_device_init": [
+    "6",
+    "23"
+  ],
+  "usb_device_start": [
+    "7",
+    "24"
+  ],
+  "usb_device_stop": [
+    "8",
+    "25"
+  ],
+  "usb_device_release": [
+    "9",
+    "26"
+  ],
+  "work_rescan_handler": [
+    "36",
+    "51"
+  ],
+  "work_cleanup_handler": [
+    "37",
+    "52"
+  ],
+  "network_event_handler": [
+    "38",
+    "53"
+  ],
+  "io_event_handler": [
+    "39",
+    "54"
+  ],
+  "data_ready_callback": [
+    "40",
+    "55"
+  ],
+  "completion_callback": [
+    "41",
+    "56"
+  ],
+  "module_setup": [
+    "65",
+    "72"
+  ],
+  "module_execute": [
+    "66",
+    "73"
+  ],
+  "module_teardown": [
+    "67",
+    "74"
+  ],
+  "subsystem_init": [
+    "79",
+    "90"
+  ],
+  "subsystem_run": [
+    "80",
+    "91"
+  ]
+}

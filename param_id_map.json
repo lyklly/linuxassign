@@ -1,0 +1,18 @@
+{
+  "priv+device_init_handler": "10",
+  "priv+device_start_handler": "11",
+  "priv+device_stop_handler": "12",
+  "priv+device_release_handler": "13",
+  "priv+usb_device_init": "14",
+  "priv+usb_device_start": "15",
+  "priv+usb_device_stop": "16",
+  "priv+usb_device_release": "17",
+  "work+work_rescan_handler": "42",
+  "work+work_cleanup_handler": "43",
+  "context+network_event_handler": "44",
+  "context+io_event_handler": "45",
+  "data+data_ready_callback": "46",
+  "status+data_ready_callback": "47",
+  "data+completion_callback": "48",
+  "status+completion_callback": "49"
+}

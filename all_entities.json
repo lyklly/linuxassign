@@ -1,0 +1,1101 @@
+[
+  {
+    "id": "103",
+    "name": "next",
+    "type": "FIELD",
+    "style": null,
+    "scope": "list_node",
+    "start_line": 6,
+    "end_line": 6,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "104",
+    "name": "prev",
+    "type": "FIELD",
+    "style": null,
+    "scope": "list_node",
+    "start_line": 7,
+    "end_line": 7,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "105",
+    "name": "entry",
+    "type": "FIELD",
+    "style": null,
+    "scope": "work_struct",
+    "start_line": 12,
+    "end_line": 12,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "106",
+    "name": "func",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "work_struct",
+    "start_line": 13,
+    "end_line": 13,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "107",
+    "name": "flags",
+    "type": "FIELD",
+    "style": "unsigned long",
+    "scope": "work_struct",
+    "start_line": 14,
+    "end_line": 14,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "108",
+    "name": "pending",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "work_struct",
+    "start_line": 15,
+    "end_line": 15,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "109",
+    "name": "expires",
+    "type": "FIELD",
+    "style": "unsigned long",
+    "scope": "timer",
+    "start_line": 20,
+    "end_line": 20,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "110",
+    "name": "callback",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "timer",
+    "start_line": 21,
+    "end_line": 21,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "111",
+    "name": "data",
+    "type": "FIELD",
+    "style": "unsigned long",
+    "scope": "timer",
+    "start_line": 22,
+    "end_line": 22,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "112",
+    "name": "active",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "timer",
+    "start_line": 23,
+    "end_line": 23,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "113",
+    "name": "work",
+    "type": "FIELD",
+    "style": null,
+    "scope": "delayed_work",
+    "start_line": 28,
+    "end_line": 28,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "114",
+    "name": "timer",
+    "type": "FIELD",
+    "style": null,
+    "scope": "delayed_work",
+    "start_line": 29,
+    "end_line": 29,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "115",
+    "name": "list",
+    "type": "FIELD",
+    "style": null,
+    "scope": "event_handler",
+    "start_line": 34,
+    "end_line": 34,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "116",
+    "name": "handler",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "event_handler",
+    "start_line": 35,
+    "end_line": 35,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "117",
+    "name": "context",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "event_handler",
+    "start_line": 36,
+    "end_line": 36,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "118",
+    "name": "priority",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "event_handler",
+    "start_line": 37,
+    "end_line": 37,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "119",
+    "name": "init",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "device_ops",
+    "start_line": 42,
+    "end_line": 42,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "120",
+    "name": "start",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "device_ops",
+    "start_line": 43,
+    "end_line": 43,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "121",
+    "name": "stop",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "device_ops",
+    "start_line": 44,
+    "end_line": 44,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "122",
+    "name": "release",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "device_ops",
+    "start_line": 45,
+    "end_line": 45,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "123",
+    "name": "name",
+    "type": "FIELD",
+    "style": "char",
+    "scope": "device",
+    "start_line": 50,
+    "end_line": 50,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "124",
+    "name": "ops",
+    "type": "FIELD",
+    "style": null,
+    "scope": "device",
+    "start_line": 51,
+    "end_line": 51,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "125",
+    "name": "private_data",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "device",
+    "start_line": 52,
+    "end_line": 52,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "126",
+    "name": "status",
+    "type": "FIELD",
+    "style": "int",
+    "scope": "device",
+    "start_line": 53,
+    "end_line": 53,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "127",
+    "name": "node",
+    "type": "FIELD",
+    "style": null,
+    "scope": "callback_entry",
+    "start_line": 58,
+    "end_line": 58,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "128",
+    "name": "callback",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "callback_entry",
+    "start_line": 59,
+    "end_line": 59,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "129",
+    "name": "data",
+    "type": "FIELD",
+    "style": "void",
+    "scope": "callback_entry",
+    "start_line": 60,
+    "end_line": 60,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "1",
+    "name": "device.c",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "18",
+    "name": "device.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.h"
+  },
+  {
+    "id": "35",
+    "name": "handlers.c",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "50",
+    "name": "handlers.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.h"
+  },
+  {
+    "id": "63",
+    "name": "macros.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\macros.h"
+  },
+  {
+    "id": "64",
+    "name": "module.c",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "71",
+    "name": "module.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "78",
+    "name": "subsystem.c",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "89",
+    "name": "subsystem.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.h"
+  },
+  {
+    "id": "94",
+    "name": "types.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "2",
+    "name": "device_init_handler",
+    "type": "FUNCTION",
+    "style": "int",
+    "start_line": 4,
+    "end_line": 9,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "3",
+    "name": "device_start_handler",
+    "type": "FUNCTION",
+    "style": "int",
+    "start_line": 11,
+    "end_line": 16,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "4",
+    "name": "device_stop_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 18,
+    "end_line": 22,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "5",
+    "name": "device_release_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 24,
+    "end_line": 28,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "6",
+    "name": "usb_device_init",
+    "type": "FUNCTION",
+    "style": "int",
+    "start_line": 30,
+    "end_line": 35,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "7",
+    "name": "usb_device_start",
+    "type": "FUNCTION",
+    "style": "int",
+    "start_line": 37,
+    "end_line": 42,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "8",
+    "name": "usb_device_stop",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 44,
+    "end_line": 48,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "9",
+    "name": "usb_device_release",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 50,
+    "end_line": 54,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "19",
+    "name": "device_init_handler",
+    "type": "FUNCTION",
+    "style": "int",
+    "start_line": 5,
+    "end_line": 5,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.h"
+  },
+  {
+    "id": "20",
+    "name": "device_start_handler",
+    "type": "FUNCTION",
+    "style": "int",
+    "start_line": 6,
+    "end_line": 6,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.h"
+  },
+  {
+    "id": "21",
+    "name": "device_stop_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 7,
+    "end_line": 7,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.h"
+  },
+  {
+    "id": "22",
+    "name": "device_release_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 8,
+    "end_line": 8,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.h"
+  },
+  {
+    "id": "23",
+    "name": "usb_device_init",
+    "type": "FUNCTION",
+    "style": "int",
+    "start_line": 11,
+    "end_line": 11,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.h"
+  },
+  {
+    "id": "24",
+    "name": "usb_device_start",
+    "type": "FUNCTION",
+    "style": "int",
+    "start_line": 12,
+    "end_line": 12,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.h"
+  },
+  {
+    "id": "25",
+    "name": "usb_device_stop",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 13,
+    "end_line": 13,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.h"
+  },
+  {
+    "id": "26",
+    "name": "usb_device_release",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 14,
+    "end_line": 14,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.h"
+  },
+  {
+    "id": "36",
+    "name": "work_rescan_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 4,
+    "end_line": 10,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "37",
+    "name": "work_cleanup_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 12,
+    "end_line": 18,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "38",
+    "name": "network_event_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 21,
+    "end_line": 25,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "39",
+    "name": "io_event_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 27,
+    "end_line": 31,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "40",
+    "name": "data_ready_callback",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 34,
+    "end_line": 39,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "41",
+    "name": "completion_callback",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 41,
+    "end_line": 46,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "51",
+    "name": "work_rescan_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 7,
+    "end_line": 7,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.h"
+  },
+  {
+    "id": "52",
+    "name": "work_cleanup_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 8,
+    "end_line": 8,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.h"
+  },
+  {
+    "id": "53",
+    "name": "network_event_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 11,
+    "end_line": 11,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.h"
+  },
+  {
+    "id": "54",
+    "name": "io_event_handler",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 12,
+    "end_line": 12,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.h"
+  },
+  {
+    "id": "55",
+    "name": "data_ready_callback",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 15,
+    "end_line": 15,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.h"
+  },
+  {
+    "id": "56",
+    "name": "completion_callback",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 16,
+    "end_line": 16,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.h"
+  },
+  {
+    "id": "65",
+    "name": "module_setup",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 11,
+    "end_line": 22,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "66",
+    "name": "module_execute",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 25,
+    "end_line": 35,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "67",
+    "name": "module_teardown",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 38,
+    "end_line": 44,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "72",
+    "name": "module_setup",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 5,
+    "end_line": 5,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "73",
+    "name": "module_execute",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 6,
+    "end_line": 6,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "74",
+    "name": "module_teardown",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 7,
+    "end_line": 7,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "79",
+    "name": "subsystem_init",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 17,
+    "end_line": 44,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "80",
+    "name": "subsystem_run",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 47,
+    "end_line": 65,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "90",
+    "name": "subsystem_init",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 5,
+    "end_line": 5,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.h"
+  },
+  {
+    "id": "91",
+    "name": "subsystem_run",
+    "type": "FUNCTION",
+    "style": "void",
+    "start_line": 6,
+    "end_line": 6,
+    "is_declaration": true,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.h"
+  },
+  {
+    "id": "10",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "device_init_handler",
+    "role": "param",
+    "start_line": 4,
+    "end_line": 4,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "11",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "device_start_handler",
+    "role": "param",
+    "start_line": 11,
+    "end_line": 11,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "12",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "device_stop_handler",
+    "role": "param",
+    "start_line": 18,
+    "end_line": 18,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "13",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "device_release_handler",
+    "role": "param",
+    "start_line": 24,
+    "end_line": 24,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "14",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "usb_device_init",
+    "role": "param",
+    "start_line": 30,
+    "end_line": 30,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "15",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "usb_device_start",
+    "role": "param",
+    "start_line": 37,
+    "end_line": 37,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "16",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "usb_device_stop",
+    "role": "param",
+    "start_line": 44,
+    "end_line": 44,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "17",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "usb_device_release",
+    "role": "param",
+    "start_line": 50,
+    "end_line": 50,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "42",
+    "name": "work",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "work_rescan_handler",
+    "role": "param",
+    "start_line": 4,
+    "end_line": 4,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "43",
+    "name": "work",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "work_cleanup_handler",
+    "role": "param",
+    "start_line": 12,
+    "end_line": 12,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "44",
+    "name": "context",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "network_event_handler",
+    "role": "param",
+    "start_line": 21,
+    "end_line": 21,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "45",
+    "name": "context",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "io_event_handler",
+    "role": "param",
+    "start_line": 27,
+    "end_line": 27,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "46",
+    "name": "data",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "data_ready_callback",
+    "role": "param",
+    "start_line": 34,
+    "end_line": 34,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "47",
+    "name": "status",
+    "type": "VARIABLE",
+    "style": "int",
+    "scope": "data_ready_callback",
+    "role": "param",
+    "start_line": 34,
+    "end_line": 34,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "48",
+    "name": "data",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "completion_callback",
+    "role": "param",
+    "start_line": 41,
+    "end_line": 41,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "49",
+    "name": "status",
+    "type": "VARIABLE",
+    "style": "int",
+    "scope": "completion_callback",
+    "role": "param",
+    "start_line": 41,
+    "end_line": 41,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "95",
+    "name": "list_node",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 5,
+    "end_line": 8,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "96",
+    "name": "work_struct",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 11,
+    "end_line": 16,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "97",
+    "name": "timer",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 19,
+    "end_line": 24,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "98",
+    "name": "delayed_work",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 27,
+    "end_line": 30,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "99",
+    "name": "event_handler",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 33,
+    "end_line": 38,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "100",
+    "name": "device_ops",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 41,
+    "end_line": 46,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "101",
+    "name": "device",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 49,
+    "end_line": 54,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "102",
+    "name": "callback_entry",
+    "type": "STRUCT",
+    "scope": "global",
+    "start_line": 57,
+    "end_line": 61,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  },
+  {
+    "id": "68",
+    "name": "module_work",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 6,
+    "end_line": 6,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "69",
+    "name": "module_event",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 7,
+    "end_line": 7,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "70",
+    "name": "module_callback",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 8,
+    "end_line": 8,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "75",
+    "name": "module_setup",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "global",
+    "start_line": 5,
+    "end_line": 5,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "76",
+    "name": "module_execute",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "global",
+    "start_line": 6,
+    "end_line": 6,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "77",
+    "name": "module_teardown",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "global",
+    "start_line": 7,
+    "end_line": 7,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "81",
+    "name": "global_rescan_work",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 7,
+    "end_line": 7,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "82",
+    "name": "global_cleanup_work",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 8,
+    "end_line": 8,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "83",
+    "name": "net_handler",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 9,
+    "end_line": 9,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "84",
+    "name": "io_handler",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 10,
+    "end_line": 10,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "85",
+    "name": "usb_device",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 11,
+    "end_line": 11,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "86",
+    "name": "pci_device",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 12,
+    "end_line": 12,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "87",
+    "name": "data_callback",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 13,
+    "end_line": 13,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "88",
+    "name": "completion_cb",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "global",
+    "start_line": 14,
+    "end_line": 14,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "92",
+    "name": "subsystem_init",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "global",
+    "start_line": 5,
+    "end_line": 5,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.h"
+  },
+  {
+    "id": "93",
+    "name": "subsystem_run",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "global",
+    "start_line": 6,
+    "end_line": 6,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.h"
+  }
+]

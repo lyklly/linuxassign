@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "name": "device.c",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "18",
+    "name": "device.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.h"
+  },
+  {
+    "id": "35",
+    "name": "handlers.c",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "50",
+    "name": "handlers.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.h"
+  },
+  {
+    "id": "63",
+    "name": "macros.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\macros.h"
+  },
+  {
+    "id": "64",
+    "name": "module.c",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.c"
+  },
+  {
+    "id": "71",
+    "name": "module.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\module.h"
+  },
+  {
+    "id": "78",
+    "name": "subsystem.c",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.c"
+  },
+  {
+    "id": "89",
+    "name": "subsystem.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\subsystem.h"
+  },
+  {
+    "id": "94",
+    "name": "types.h",
+    "type": "FILE",
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\types.h"
+  }
+]

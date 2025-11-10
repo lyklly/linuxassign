@@ -1,0 +1,178 @@
+[
+  {
+    "id": "10",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "device_init_handler",
+    "role": "param",
+    "start_line": 4,
+    "end_line": 4,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "11",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "device_start_handler",
+    "role": "param",
+    "start_line": 11,
+    "end_line": 11,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "12",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "device_stop_handler",
+    "role": "param",
+    "start_line": 18,
+    "end_line": 18,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "13",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "device_release_handler",
+    "role": "param",
+    "start_line": 24,
+    "end_line": 24,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "14",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "usb_device_init",
+    "role": "param",
+    "start_line": 30,
+    "end_line": 30,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "15",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "usb_device_start",
+    "role": "param",
+    "start_line": 37,
+    "end_line": 37,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "16",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "usb_device_stop",
+    "role": "param",
+    "start_line": 44,
+    "end_line": 44,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "17",
+    "name": "priv",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "usb_device_release",
+    "role": "param",
+    "start_line": 50,
+    "end_line": 50,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\device.c"
+  },
+  {
+    "id": "42",
+    "name": "work",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "work_rescan_handler",
+    "role": "param",
+    "start_line": 4,
+    "end_line": 4,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "43",
+    "name": "work",
+    "type": "VARIABLE",
+    "style": null,
+    "scope": "work_cleanup_handler",
+    "role": "param",
+    "start_line": 12,
+    "end_line": 12,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "44",
+    "name": "context",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "network_event_handler",
+    "role": "param",
+    "start_line": 21,
+    "end_line": 21,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "45",
+    "name": "context",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "io_event_handler",
+    "role": "param",
+    "start_line": 27,
+    "end_line": 27,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "46",
+    "name": "data",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "data_ready_callback",
+    "role": "param",
+    "start_line": 34,
+    "end_line": 34,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "47",
+    "name": "status",
+    "type": "VARIABLE",
+    "style": "int",
+    "scope": "data_ready_callback",
+    "role": "param",
+    "start_line": 34,
+    "end_line": 34,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "48",
+    "name": "data",
+    "type": "VARIABLE",
+    "style": "void",
+    "scope": "completion_callback",
+    "role": "param",
+    "start_line": 41,
+    "end_line": 41,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  },
+  {
+    "id": "49",
+    "name": "status",
+    "type": "VARIABLE",
+    "style": "int",
+    "scope": "completion_callback",
+    "role": "param",
+    "start_line": 41,
+    "end_line": 41,
+    "source_file": "E:\\cpppro\\clang_kg\\apply_assign\\addition\\handlers.c"
+  }
+]

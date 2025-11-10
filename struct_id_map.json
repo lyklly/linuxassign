@@ -1,0 +1,26 @@
+{
+  "list_node+global": [
+    "95"
+  ],
+  "work_struct+global": [
+    "96"
+  ],
+  "timer+global": [
+    "97"
+  ],
+  "delayed_work+global": [
+    "98"
+  ],
+  "event_handler+global": [
+    "99"
+  ],
+  "device_ops+global": [
+    "100"
+  ],
+  "device+global": [
+    "101"
+  ],
+  "callback_entry+global": [
+    "102"
+  ]
+}

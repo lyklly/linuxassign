@@ -1,0 +1,152 @@
+(全局fallback) try struct_name=None for field=work
+(断链-fallback) before field=entry parent_struct=None
+最终parent_struct=None, last_field=next
+  => fieldid=None, tailid=None, RHS=global_rescan_work->work->entry
+(全局fallback) try struct_name=None for field=work
+(断链-fallback) before field=entry parent_struct=None
+最终parent_struct=None, last_field=prev
+  => fieldid=None, tailid=None, RHS=global_rescan_work->work->entry
+(全局fallback) try struct_name=None for field=work
+最终parent_struct=None, last_field=func
+  => fieldid=None, tailid=36, RHS=work_rescan_handler
+(全局fallback) try struct_name=None for field=work
+最终parent_struct=None, last_field=flags
+  => fieldid=None, tailid=None, RHS=0x2000
+(全局fallback) try struct_name=None for field=work
+最终parent_struct=None, last_field=pending
+  => fieldid=None, tailid=None, RHS=0
+(全局fallback) try struct_name=timer for field=timer
+最终parent_struct=timer, last_field=callback
+  => fieldid=110, tailid=None, RHS=NULL
+(全局fallback) try struct_name=timer for field=timer
+最终parent_struct=timer, last_field=active
+  => fieldid=112, tailid=None, RHS=0
+(全局fallback) try struct_name=None for field=work
+(断链-fallback) before field=entry parent_struct=None
+最终parent_struct=None, last_field=next
+  => fieldid=None, tailid=None, RHS=global_cleanup_work->work->entry
+(全局fallback) try struct_name=None for field=work
+(断链-fallback) before field=entry parent_struct=None
+最终parent_struct=None, last_field=prev
+  => fieldid=None, tailid=None, RHS=global_cleanup_work->work->entry
+(全局fallback) try struct_name=None for field=work
+最终parent_struct=None, last_field=func
+  => fieldid=None, tailid=37, RHS=work_cleanup_handler
+(全局fallback) try struct_name=None for field=work
+最终parent_struct=None, last_field=flags
+  => fieldid=None, tailid=None, RHS=0x2000
+(全局fallback) try struct_name=None for field=work
+最终parent_struct=None, last_field=pending
+  => fieldid=None, tailid=None, RHS=0
+(全局fallback) try struct_name=timer for field=timer
+最终parent_struct=timer, last_field=callback
+  => fieldid=110, tailid=None, RHS=NULL
+(全局fallback) try struct_name=timer for field=timer
+最终parent_struct=timer, last_field=active
+  => fieldid=112, tailid=None, RHS=0
+(全局fallback) try struct_name=None for field=list
+最终parent_struct=None, last_field=next
+  => fieldid=None, tailid=None, RHS=net_handler->list
+(全局fallback) try struct_name=None for field=list
+最终parent_struct=None, last_field=prev
+  => fieldid=None, tailid=None, RHS=net_handler->list
+最终parent_struct=event_handler, last_field=handler
+  => fieldid=116, tailid=38, RHS=network_event_handler
+最终parent_struct=event_handler, last_field=context
+  => fieldid=117, tailid=None, RHS=NULL
+最终parent_struct=event_handler, last_field=priority
+  => fieldid=118, tailid=None, RHS=0
+(全局fallback) try struct_name=None for field=list
+最终parent_struct=None, last_field=next
+  => fieldid=None, tailid=None, RHS=io_handler->list
+(全局fallback) try struct_name=None for field=list
+最终parent_struct=None, last_field=prev
+  => fieldid=None, tailid=None, RHS=io_handler->list
+最终parent_struct=event_handler, last_field=handler
+  => fieldid=116, tailid=39, RHS=io_event_handler
+最终parent_struct=event_handler, last_field=context
+  => fieldid=117, tailid=None, RHS=NULL
+最终parent_struct=event_handler, last_field=priority
+  => fieldid=118, tailid=None, RHS=0
+(全局fallback) try struct_name=None for field=ops
+最终parent_struct=None, last_field=init
+  => fieldid=None, tailid=6, RHS=usb_device_init
+(全局fallback) try struct_name=None for field=ops
+最终parent_struct=None, last_field=start
+  => fieldid=None, tailid=7, RHS=usb_device_start
+(全局fallback) try struct_name=None for field=ops
+最终parent_struct=None, last_field=stop
+  => fieldid=None, tailid=8, RHS=usb_device_stop
+(全局fallback) try struct_name=None for field=ops
+最终parent_struct=None, last_field=release
+  => fieldid=None, tailid=9, RHS=usb_device_release
+最终parent_struct=device, last_field=status
+  => fieldid=126, tailid=None, RHS=0
+(全局fallback) try struct_name=None for field=ops
+最终parent_struct=None, last_field=init
+  => fieldid=None, tailid=2, RHS=device_init_handler
+(全局fallback) try struct_name=None for field=ops
+最终parent_struct=None, last_field=start
+  => fieldid=None, tailid=3, RHS=device_start_handler
+(全局fallback) try struct_name=None for field=ops
+最终parent_struct=None, last_field=stop
+  => fieldid=None, tailid=4, RHS=device_stop_handler
+(全局fallback) try struct_name=None for field=ops
+最终parent_struct=None, last_field=release
+  => fieldid=None, tailid=5, RHS=device_release_handler
+最终parent_struct=device, last_field=status
+  => fieldid=126, tailid=None, RHS=0
+(全局fallback) try struct_name=None for field=node
+最终parent_struct=None, last_field=next
+  => fieldid=None, tailid=None, RHS=data_callback->node
+(全局fallback) try struct_name=None for field=node
+最终parent_struct=None, last_field=prev
+  => fieldid=None, tailid=None, RHS=data_callback->node
+最终parent_struct=callback_entry, last_field=callback
+  => fieldid=128, tailid=40, RHS=data_ready_callback
+最终parent_struct=callback_entry, last_field=data
+  => fieldid=129, tailid=None, RHS=NULL
+(全局fallback) try struct_name=None for field=node
+最终parent_struct=None, last_field=next
+  => fieldid=None, tailid=None, RHS=completion_cb->node
+(全局fallback) try struct_name=None for field=node
+最终parent_struct=None, last_field=prev
+  => fieldid=None, tailid=None, RHS=completion_cb->node
+最终parent_struct=callback_entry, last_field=callback
+  => fieldid=128, tailid=41, RHS=completion_callback
+最终parent_struct=callback_entry, last_field=data
+  => fieldid=129, tailid=None, RHS=NULL
+(全局fallback) try struct_name=None for field=entry
+最终parent_struct=None, last_field=next
+  => fieldid=None, tailid=None, RHS=module_work->entry
+(全局fallback) try struct_name=None for field=entry
+最终parent_struct=None, last_field=prev
+  => fieldid=None, tailid=None, RHS=module_work->entry
+最终parent_struct=work_struct, last_field=func
+  => fieldid=106, tailid=37, RHS=work_cleanup_handler
+最终parent_struct=work_struct, last_field=flags
+  => fieldid=107, tailid=None, RHS=0
+最终parent_struct=work_struct, last_field=pending
+  => fieldid=108, tailid=None, RHS=0
+(全局fallback) try struct_name=None for field=list
+最终parent_struct=None, last_field=next
+  => fieldid=None, tailid=None, RHS=module_event->list
+(全局fallback) try struct_name=None for field=list
+最终parent_struct=None, last_field=prev
+  => fieldid=None, tailid=None, RHS=module_event->list
+最终parent_struct=event_handler, last_field=handler
+  => fieldid=116, tailid=39, RHS=io_event_handler
+最终parent_struct=event_handler, last_field=context
+  => fieldid=117, tailid=None, RHS=module_work
+最终parent_struct=event_handler, last_field=priority
+  => fieldid=118, tailid=None, RHS=0
+(全局fallback) try struct_name=None for field=node
+最终parent_struct=None, last_field=next
+  => fieldid=None, tailid=None, RHS=module_callback->node
+(全局fallback) try struct_name=None for field=node
+最终parent_struct=None, last_field=prev
+  => fieldid=None, tailid=None, RHS=module_callback->node
+最终parent_struct=callback_entry, last_field=callback
+  => fieldid=128, tailid=41, RHS=completion_callback
+最终parent_struct=callback_entry, last_field=data
+  => fieldid=129, tailid=None, RHS=module_event
